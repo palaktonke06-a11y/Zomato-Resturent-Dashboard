@@ -1,42 +1,131 @@
-📊 Project Name: Zomato Restaurant Strategy & Consumer Analytics Dashboard
+# 📊 Zomato Restaurant Strategy & Consumer Analytics Dashboard
 
-📝 Project Overview
-This project addresses the operational and market positioning challenges faced in the highly competitive food aggregator and restaurant space. The objective was to consolidate extensive restaurant listings, user engagement metrics, and regional dining behaviors into a centralized intelligence hub. By designing this interactive dashboard, I provided a data-driven solution that allows business stakeholders to analyze cuisine trends, evaluate online ordering vs. table booking demographics, understand geographic distribution, and cross-examine dining costs against consumer satisfaction ratings.
+## 📌 Project Overview
 
-🚀 Key Features & Insights
-Market Share & Culinary Mapping: Identifies the volume footprint across cities and highlights the top-performing cuisines capturing the market.
-Operational Readiness Auditing: Tracks consumer adoption of key service offerings like table bookings and online deliveries.
-Cost-Value Matrix: Cross-analyzes average meal costs for two people against restaurant aggregate ratings to uncover optimal price segments.
+The **Zomato Restaurant Strategy & Consumer Analytics Dashboard** is an interactive Power BI project designed to analyze restaurant distribution, consumer preferences, service availability, pricing strategies, and customer engagement across multiple cities.
 
-1. Restaurant Distribution & Feature Overview
+The project transforms raw restaurant data into meaningful business insights, helping stakeholders understand market trends, evaluate restaurant performance, identify popular cuisines, and assess the relationship between pricing and customer satisfaction.
 
-Visuals Breakdown:
-KPI Summary Cards: Tracks high-level aggregate targets including Total Restaurants (9.536K), Average Rating metrics (25.42K), and Total Votes compiled (1M).
-Horizontal Bar Chart (City Wise Restaurant Count): Ranks regional presence, clearly isolating New Delhi as the largest market hub, followed by Gurgaon and Noida.
-Pie Chart (Online Delivery Analysis): Breaks down the share of listings that offer delivery features, revealing that 74.31% do not offer online delivery compared to 25.69% that do.
-Donut Chart (Table Booking Analysis): Highlights feature availability, showing that an overwhelming 87.86% of restaurants do not support table bookings while 12.14% do.
-Vertical Column Chart (Top 10 Cuisines): Identifies consumer options by tracking restaurant counts per cuisine, with North Indian scaling as the absolute market leader.
-Interactive Slicer List (City): A vertical checkbox selector enabling immediate workspace filtering across international and local markets like Abu Dhabi, Agra, Ahmedabad, and Albany.
+The dashboard is divided into two major analytical sections, providing a comprehensive view of restaurant market dynamics and consumer behavior.
 
-2. Cost Dynamics & Performance Metrics
+## 🎯 Project Objectives
 
-Visuals Breakdown:
-Scatter Plot (Average Cost for Two vs Rating): Maps individual restaurant positions by plotting aggregate ratings against the average cost for two to spotlight cost-efficiency clusters.
-Funnel Chart (City by Price Range): Displays a tiered volume distribution model charting down restaurant listings across predefined cost-tier classifications.
-Clustered Column Chart (Price Range vs Average Rating): Directly evaluates whether higher price bands match higher consumer ratings across performance thresholds.
-Horizontal Bar Chart (Top 10 Restaurants by Votes): Ranks prominent restaurants by total customer engagement metrics in key metropolitan hubs.
-Area Chart (City Restaurants Counts): Smoothly charts density slopes of listings across localized markets to reveal supply volumes.
-Detailed Operations Table: A granular matrix grid providing precise row-level auditing of specific venues (e.g., Denny's, Famous Dave's Barbecue, Pizza Di Rocco) across their exact Localities, Vote volumes, Price Ranges, and Average Cost for Two.
+- Analyze restaurant distribution across different cities.
+- Identify the most popular cuisines and market trends.
+- Evaluate online delivery and table booking availability.
+- Understand the relationship between restaurant pricing and customer ratings.
+- Identify highly voted restaurants and customer engagement patterns.
+- Compare restaurant performance across different price segments.
+- Support data-driven restaurant and business strategy decisions.
 
-🛠️ Tech Stack Used
-Analytics Tool: Power BI Desktop
-Data Source: Zomato Restaurant Global Listings Dataset (Excel / CSV)
-DAX Functions & Metrics: Count of Restaurant ID, Sum of Aggregate Rating, Total Votes Distribution, Feature Delivery Percentages, and Price Tier Segmentation.
+## 🚀 Key Features & Business Insights
 
-📷 Dashboard Screenshots
+### 1. Restaurant Distribution & Feature Overview
 
-1. Restaurant Distribution & Feature Overview
-<img src="Screenshot 2026-06-14 131957.png" width="100%">
+This dashboard focuses on restaurant market presence, cuisine popularity, and service availability.
 
-2. Cost Dynamics & Performance Metrics
-<img src="Screenshot 2026-06-14 132050.png" width="100%">
+**Visualizations Used:**
+
+| Visualization | Business Purpose |
+|---|---|
+| KPI Cards | Display total restaurants, rating metrics, and customer votes. |
+| Horizontal Bar Chart | Analyze city-wise restaurant distribution and identify major markets. |
+| Pie Chart | Compare restaurants offering online delivery versus those that do not. |
+| Donut Chart | Analyze table booking service availability. |
+| Column Chart | Identify the top 10 most popular cuisines based on restaurant count. |
+| City Slicer | Enable interactive filtering across different cities. |
+
+**Key Insights:**
+- New Delhi represents the largest restaurant market, followed by Gurgaon and Noida.
+- Approximately 25.69% of restaurants offer online delivery.
+- Around 12.14% of restaurants provide table booking facilities.
+- North Indian cuisine has the highest restaurant presence.
+- The city slicer enables dynamic comparison across different geographical markets.
+
+### 2. Cost Dynamics & Performance Metrics
+
+This dashboard analyzes restaurant pricing, customer ratings, and engagement to understand the relationship between cost and consumer satisfaction.
+
+**Visualizations Used:**
+
+| Visualization | Business Purpose |
+|---|---|
+| Scatter Plot | Analyze the relationship between average cost for two and aggregate ratings. |
+| Funnel Chart | Visualize restaurant distribution across price ranges. |
+| Clustered Column Chart | Compare average customer ratings across different price segments. |
+| Horizontal Bar Chart | Identify the top 10 restaurants based on customer votes. |
+| Area Chart | Analyze restaurant distribution across cities. |
+| Detailed Data Table | Examine restaurant-level information, including locality, votes, price range, and average cost. |
+
+**Key Insights:**
+- Evaluates whether expensive restaurants receive better customer ratings.
+- Identifies restaurant concentration across different pricing segments.
+- Highlights restaurants with high customer engagement.
+- Helps identify potential value-for-money restaurant segments.
+- Provides detailed restaurant-level information for further analysis.
+
+## 📈 Key Performance Indicators (KPIs)
+
+The dashboard includes the following major performance metrics:
+
+- **Total Restaurants:** 9.536K
+- **Rating Records:** 25.42K (as displayed in the dashboard)
+- **Total Customer Votes:** 1M
+- **Online Delivery Availability:** 25.69%
+- **Table Booking Availability:** 12.14%
+
+## 🛠️ Tech Stack & Tools
+
+- **Power BI Desktop** – Dashboard development and visualization.
+- **Microsoft Excel / CSV** – Data source.
+- **Power Query** – Data cleaning and transformation.
+- **DAX (Data Analysis Expressions)** – KPI calculations and analytical measures.
+- **Data Visualization** – Interactive charts, slicers, and performance indicators.
+
+## 📊 Data Analysis & DAX
+
+The project uses DAX measures and calculations for:
+
+- Total Restaurant Count.
+- Average Aggregate Rating.
+- Total Customer Votes.
+- Online Delivery Percentage.
+- Table Booking Percentage.
+- Price Range Segmentation.
+- City-wise Restaurant Distribution.
+- Cuisine-wise Restaurant Analysis.
+
+## 📷 Dashboard Screenshots
+
+### 1. Restaurant Distribution & Feature Overview
+
+![Restaurant Distribution Dashboard](Screenshot%202026-06-14%20131957.png)
+
+### 2. Cost Dynamics & Performance Metrics
+
+![Cost Dynamics Dashboard](Screenshot%202026-06-14%20132050.png)
+
+## 💡 Business Value
+
+This dashboard provides a centralized analytical view of restaurant market performance and consumer preferences. It can help restaurant businesses and decision-makers:
+
+- Identify high-potential geographical markets.
+- Understand customer preferences and popular cuisines.
+- Evaluate service adoption opportunities.
+- Analyze pricing competitiveness.
+- Identify customer engagement patterns.
+- Make informed decisions using interactive business intelligence.
+
+## 🔮 Future Enhancements
+
+- Add customer segmentation analysis.
+- Introduce city-wise market opportunity analysis.
+- Develop advanced pricing and revenue insights.
+- Integrate time-based restaurant performance analysis.
+- Add predictive analytics for restaurant market trends.
+
+---
+
+**Project Category:** Data Analytics | Business Intelligence | Power BI
+
+**Developed Using:** Power BI Desktop, Power Query, DAX & Excel
